@@ -1,20 +1,20 @@
 # GitHub activity
 
-Calendar: **2025-12-30 → 2026-12-30**. Snapshot: **2026-12-30T13:43:49Z**.
+Calendar: **2025-12-31 → 2026-12-31**. Snapshot: **2026-12-31T13:56:58Z**.
 
 | Calendar metric | Value |
 | --- | ---: |
-| Calendar contributions | 10,231 |
-| Active days | 283 |
+| Calendar contributions | 10,223 |
+| Active days | 282 |
 | Current streak (days) | 0 |
 | Longest streak (days) | 126 |
-| Last 30 days | 2 |
+| Last 30 days | 1 |
 
 Current streak ends today or yesterday. Longest streak covers the displayed calendar. Days missing inside the returned date window count as zero. Contributions are GitHub-visible activity, not work hours or a quality rating.
 
 ## Contribution types
 
-API collection: **2025-12-28T00:00:00Z → 2026-12-30T23:59:59Z**.
+API collection: **2025-12-28T00:00:00Z → 2026-12-31T23:59:59Z**.
 
 | API contribution type | Count |
 | --- | ---: |
